@@ -1,0 +1,77 @@
+<svg viewBox="0 0 1000 460" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="460" fill="#0f172a"/>
+
+  <text x="500" y="34" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">Document Q&amp;A Bot — Hybrid RAG Architecture</text>
+
+  <!-- Data sources -->
+  <rect x="30" y="90" width="150" height="70" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="105" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">data/</text>
+  <text x="105" y="136" text-anchor="middle" fill="#94a3b8" font-size="11">.txt .md .pdf .docx</text>
+
+  <!-- ingest -->
+  <rect x="230" y="90" width="150" height="70" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="305" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">ingest.py</text>
+  <text x="305" y="136" text-anchor="middle" fill="#94a3b8" font-size="11">chunk + embed</text>
+
+  <!-- Chroma + BM25 -->
+  <rect x="430" y="60" width="160" height="60" rx="10" fill="#1e3a5f" stroke="#3b82f6"/>
+  <text x="510" y="86" text-anchor="middle" fill="#dbeafe" font-size="13" font-weight="600">ChromaDB</text>
+  <text x="510" y="103" text-anchor="middle" fill="#93c5fd" font-size="11">dense vectors</text>
+
+  <rect x="430" y="140" width="160" height="60" rx="10" fill="#3f2a1e" stroke="#f59e0b"/>
+  <text x="510" y="166" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="600">BM25</text>
+  <text x="510" y="183" text-anchor="middle" fill="#fcd34d" font-size="11">keyword search</text>
+
+  <!-- Hybrid retriever -->
+  <rect x="640" y="90" width="170" height="70" rx="10" fill="#1e293b" stroke="#22c55e"/>
+  <text x="725" y="112" text-anchor="middle" fill="#dcfce7" font-size="13" font-weight="600">retrieval.py</text>
+  <text x="725" y="129" text-anchor="middle" fill="#86efac" font-size="11">RRF fusion +</text>
+  <text x="725" y="144" text-anchor="middle" fill="#86efac" font-size="11">cross-encoder rerank</text>
+
+  <!-- memory -->
+  <rect x="640" y="200" width="170" height="60" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="725" y="226" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">memory.py</text>
+  <text x="725" y="243" text-anchor="middle" fill="#94a3b8" font-size="11">follow-up rewriting</text>
+
+  <!-- query / LLM -->
+  <rect x="850" y="140" width="130" height="60" rx="10" fill="#312e1e" stroke="#eab308"/>
+  <text x="915" y="163" text-anchor="middle" fill="#fef9c3" font-size="12" font-weight="600">query.py</text>
+  <text x="915" y="180" text-anchor="middle" fill="#fde047" font-size="10">Groq / Claude /</text>
+  <text x="915" y="192" text-anchor="middle" fill="#fde047" font-size="10">GPT / Gemini</text>
+
+  <!-- Interfaces row -->
+  <text x="500" y="320" text-anchor="middle" fill="#64748b" font-size="12" letter-spacing="2">INTERFACES</text>
+
+  <rect x="230" y="345" width="150" height="60" rx="10" fill="#1e293b" stroke="#a855f7"/>
+  <text x="305" y="371" text-anchor="middle" fill="#f3e8ff" font-size="12" font-weight="600">main.py</text>
+  <text x="305" y="388" text-anchor="middle" fill="#d8b4fe" font-size="10">streaming CLI</text>
+
+  <rect x="425" y="345" width="150" height="60" rx="10" fill="#1e293b" stroke="#a855f7"/>
+  <text x="500" y="371" text-anchor="middle" fill="#f3e8ff" font-size="12" font-weight="600">app.py</text>
+  <text x="500" y="388" text-anchor="middle" fill="#d8b4fe" font-size="10">Streamlit chat UI</text>
+
+  <rect x="620" y="345" width="150" height="60" rx="10" fill="#1e293b" stroke="#a855f7"/>
+  <text x="695" y="371" text-anchor="middle" fill="#f3e8ff" font-size="12" font-weight="600">api.py</text>
+  <text x="695" y="388" text-anchor="middle" fill="#d8b4fe" font-size="10">FastAPI + SSE</text>
+
+  <!-- Arrows -->
+  <line x1="180" y1="125" x2="228" y2="125" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="380" y1="110" x2="428" y2="90" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="380" y1="140" x2="428" y2="165" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="590" y1="90" x2="640" y2="115" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="590" y1="170" x2="640" y2="140" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="725" y1="160" x2="725" y2="198" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="810" y1="130" x2="848" y2="160" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="915" y1="200" x2="500" y2="343" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="915" y1="200" x2="305" y2="343" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="915" y1="200" x2="695" y2="343" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+
+  <text x="500" y="430" text-anchor="middle" fill="#475569" font-size="11">Hybrid retrieval (dense + BM25) → RRF fusion → cross-encoder rerank → multi-provider LLM → streamed, cited answer</text>
+</svg>

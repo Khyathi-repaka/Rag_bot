@@ -1,0 +1,31 @@
+[
+  {"question": "Who coined the term Artificial Intelligence and when?", "expected_substring": "John McCarthy in 1956", "type": "factual"},
+  {"question": "What is General AI and does it currently exist?", "expected_substring": "does not yet exist in practice", "type": "paraphrase"},
+  {"question": "What is XAI?", "expected_substring": "explainable AI (XAI)", "type": "exact_term"},
+  {"question": "How much could AI contribute to the global economy by 2030?", "expected_substring": "$15.7 trillion", "type": "exact_term"},
+  {"question": "What ethical concerns does AI raise?", "expected_substring": "bias in algorithms, privacy violations, job displacement", "type": "factual"},
+
+  {"question": "What temperature target did the Paris Agreement set?", "expected_substring": "well below 2\u00b0C above pre-industrial levels", "type": "factual"},
+  {"question": "What does IPCC stand for?", "expected_substring": "Intergovernmental Panel on Climate Change (IPCC)", "type": "exact_term"},
+  {"question": "How much have solar and wind power costs dropped in the past decade?", "expected_substring": "dropped dramatically", "type": "factual"},
+  {"question": "What is CCS?", "expected_substring": "Carbon Capture and Storage (CCS)", "type": "exact_term"},
+  {"question": "What document do countries submit outlining their emissions targets under international climate agreements?", "expected_substring": "Nationally Determined Contributions (NDCs)", "type": "paraphrase"},
+
+  {"question": "Who created Python and when was it first released?", "expected_substring": "Guido van Rossum and first released in 1991", "type": "factual"},
+  {"question": "What data structure does Pandas provide for tabular data?", "expected_substring": "Pandas provides the DataFrame data structure", "type": "factual"},
+  {"question": "What version of Python introduced f-strings?", "expected_substring": "introduced in Python 3.6", "type": "exact_term"},
+  {"question": "What tools are used for Python virtual environments?", "expected_substring": "venv (standard library), virtualenv, conda, and poetry", "type": "factual"},
+  {"question": "What Python feature lazily produces values for memory-efficient processing?", "expected_substring": "use yield to lazily produce values", "type": "paraphrase"},
+
+  {"question": "What was Sputnik 1 and when was it launched?", "expected_substring": "October 4, 1957", "type": "factual"},
+  {"question": "Who were the first humans to walk on the Moon?", "expected_substring": "Neil Armstrong and Buzz Aldrin", "type": "factual"},
+  {"question": "How far is Voyager 1 from Earth?", "expected_substring": "23 billion km from Earth", "type": "exact_term"},
+  {"question": "What are the challenges of human Mars missions?", "expected_substring": "radiation exposure", "type": "factual"},
+  {"question": "Which company pioneered rocket boosters that land themselves after launch?", "expected_substring": "Falcon 9 rocket's first-stage booster lands itself", "type": "paraphrase"},
+
+  {"question": "Who introduced blockchain and in what year?", "expected_substring": "introduced in 2008 by Satoshi Nakamoto", "type": "factual"},
+  {"question": "What is the difference between Proof of Work and Proof of Stake?", "expected_substring": "Proof of Stake", "type": "factual"},
+  {"question": "How does Bitcoin's transaction throughput compare to Visa?", "expected_substring": "24,000", "type": "exact_term"},
+  {"question": "What are self-executing programs on a blockchain that remove the need for intermediaries called?", "expected_substring": "Smart contracts are self-executing programs", "type": "paraphrase"},
+  {"question": "What is the fixed supply of Bitcoin?", "expected_substring": "21 million coins", "type": "exact_term"}
+]

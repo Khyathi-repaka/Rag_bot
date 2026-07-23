@@ -1,0 +1,63 @@
+Climate Change: Science, Impacts, and Solutions
+
+Section 1: Understanding Climate Change
+
+Climate change refers to long-term shifts in global temperatures and weather patterns. While climate change has occurred naturally throughout Earth's history, since the mid-20th century, human activities have been the primary driver of climate change. The burning of fossil fuels — coal, oil, and natural gas — generates greenhouse gases that trap heat in the atmosphere, causing the planet to warm.
+
+The Intergovernmental Panel on Climate Change (IPCC) is the United Nations body responsible for assessing the science related to climate change. According to the IPCC Sixth Assessment Report (2021), it is unequivocal that human influence has warmed the atmosphere, ocean, and land.
+
+Section 2: The Greenhouse Effect
+
+The greenhouse effect is a natural process that warms Earth's surface. When the sun's energy reaches Earth, some is reflected back to space and the rest is absorbed. Greenhouse gases (GHGs) in the atmosphere trap some of the outgoing heat, keeping Earth warm enough to support life. The main greenhouse gases are:
+
+- Carbon dioxide (CO2): Released primarily through fossil fuel combustion and deforestation. CO2 concentrations have increased from 280 parts per million (ppm) before industrialization to over 420 ppm today.
+- Methane (CH4): Emitted from livestock digestion, rice paddies, landfills, and natural gas leaks. It is about 80 times more potent than CO2 over a 20-year period.
+- Nitrous oxide (N2O): Released from agricultural fertilizers and industrial processes.
+- Water vapor: The most abundant greenhouse gas but amplifies warming caused by other GHGs.
+
+Section 3: Observed Impacts
+
+3.1 Temperature Rise
+Global average temperature has risen approximately 1.1°C above pre-industrial levels. The past decade (2011-2020) was the warmest on record. Arctic regions are warming 2-4 times faster than the global average.
+
+3.2 Sea Level Rise
+Global mean sea level has risen about 20 cm since 1900, with the rate accelerating. This is caused by the thermal expansion of warming oceans and melting ice from glaciers and ice sheets. Low-lying coastal areas and island nations face existential threats from flooding.
+
+3.3 Extreme Weather Events
+Climate change increases the frequency and intensity of extreme weather events including hurricanes and typhoons, heatwaves and droughts, intense rainfall and flooding, and wildfires. The economic costs of weather-related disasters have tripled since the 1980s.
+
+3.4 Biodiversity Loss
+Ecosystems are shifting as temperatures change. Coral reefs are bleaching due to warmer ocean temperatures. Species are migrating poleward or to higher altitudes. Up to one million species face extinction risks linked to climate change.
+
+Section 4: Mitigation Strategies
+
+4.1 Renewable Energy
+Transitioning from fossil fuels to renewable energy sources is essential. Solar and wind power costs have dropped dramatically — by over 80% in the past decade. Renewable energy now accounts for about 30% of global electricity generation and is growing rapidly.
+
+4.2 Energy Efficiency
+Improving energy efficiency in buildings, transportation, and industry reduces emissions while also lowering energy costs. Building retrofits, LED lighting, and efficient appliances are proven solutions.
+
+4.3 Carbon Capture and Storage (CCS)
+CCS technologies capture CO2 from industrial sources and store it underground. While promising, they remain expensive and not yet deployed at scale.
+
+4.4 Nature-Based Solutions
+Protecting and restoring forests, wetlands, and grasslands can absorb significant amounts of CO2. Reforestation and reduced deforestation are among the most cost-effective climate solutions.
+
+Section 5: Adaptation
+
+Even with aggressive emissions reductions, some degree of climate change is inevitable due to historical emissions. Adaptation strategies include:
+- Building sea walls and flood defenses
+- Developing drought-resistant crops
+- Designing heat-resilient cities with more green spaces
+- Creating early warning systems for extreme weather
+- Relocating communities from high-risk areas
+
+Section 6: International Agreements
+
+The Paris Agreement (2015) is the landmark international treaty on climate change. Countries pledged to limit global warming to well below 2°C above pre-industrial levels, preferably to 1.5°C. Nations submit Nationally Determined Contributions (NDCs) outlining their emissions reduction targets.
+
+As of 2023, current pledges put the world on track for approximately 2.4-2.7°C of warming. Stronger action is urgently needed. The COP28 summit in Dubai (2023) resulted in an agreement to transition away from fossil fuels, the first explicit mention of fossil fuels in a global climate agreement.
+
+Section 7: Economic Dimensions
+
+The cost of inaction on climate change is estimated at 10-23% of global GDP by 2100. In contrast, limiting warming to 1.5°C would require investments of about $9.2 trillion per year until 2050 — significant but manageable given global economic output. The green economy is already creating millions of jobs in renewable energy, sustainable agriculture, and clean technology.
